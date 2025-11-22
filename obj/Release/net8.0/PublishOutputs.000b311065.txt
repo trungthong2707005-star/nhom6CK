@@ -1,0 +1,12 @@
+D:\thong1\nhom6CK\publish\thong1.exe
+D:\thong1\nhom6CK\publish\appsettings.Development.json
+D:\thong1\nhom6CK\publish\appsettings.json
+D:\thong1\nhom6CK\publish\thong1.dll
+D:\thong1\nhom6CK\publish\thong1.deps.json
+D:\thong1\nhom6CK\publish\thong1.runtimeconfig.json
+D:\thong1\nhom6CK\publish\thong1.pdb
+D:\thong1\nhom6CK\publish\Microsoft.AspNetCore.OpenApi.dll
+D:\thong1\nhom6CK\publish\Microsoft.OpenApi.dll
+D:\thong1\nhom6CK\publish\Swashbuckle.AspNetCore.Swagger.dll
+D:\thong1\nhom6CK\publish\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\thong1\nhom6CK\publish\Swashbuckle.AspNetCore.SwaggerUI.dll
