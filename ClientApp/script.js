@@ -20,7 +20,7 @@ async function loadContacts() {
                 <td>${c.email}</td>
                 <td>${c.note}</td>
                 <td>
-                    <button onclick="editContact(${c.id})">Sửa</button>
+                    <button onclick="editContact(${c.id}, '${c.name}', '${c.phone}', '${c.email}', '${c.note}')">Sửa</button>
                     <button onclick="deleteContact(${c.id})">Xóa</button>
                 </td>
             </tr>`;
@@ -80,12 +80,19 @@ async function deleteContact(id) {
     else alert("Xóa thất bại (Check API Key?)");
 }
 
-function editContact(id) {
-    // Logic đơn giản: lấy data từ dòng hiện tại hoặc fetch lại detail
-    // Ở đây ta fetch lại cho chắc
-    // (Sinh viên tự implement logic điền dữ liệu vào form)
-    alert(`Sửa ID: ${id} - Hãy điền ID vào form hidden và thông tin vào ô input để test logic PUT`);
+function editContact(id, name, phone, email, note) {
+    // 1. Điền ID vào ô ẩn (để máy biết là đang sửa ai)
     document.getElementById('contactId').value = id;
+
+    // 2. Điền thông tin cũ lên các ô input cho người dùng thấy
+    document.getElementById('name').value = name;
+    document.getElementById('phone').value = phone;
+    document.getElementById('email').value = email;
+    document.getElementById('note').value = note;
+
+    // 3. Đổi màu nút Lưu hoặc thông báo nhẹ (Tùy chọn)
+    // Không dùng alert nữa cho đỡ phiền
+    console.log("Đang sửa ID: " + id);
 }
 
 function changePage(delta) {

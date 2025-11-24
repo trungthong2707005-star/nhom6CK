@@ -31,6 +31,7 @@ namespace ContactApp.API.Controllers
         [HttpGet]
         public IActionResult GetContacts([FromQuery] string? search, [FromQuery] int page = 1, [FromQuery] int pageSize = 5)
         {
+            //throw new Exception("Demo lỗi 500 cho thầy xem");
             var query = _contacts.AsQueryable();
 
             // Search logic
